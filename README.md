@@ -33,7 +33,7 @@ studies or effect sizes. Articles, preprints and trial registrations may describ
 the same study. Consult the dataset's rights and source metadata before reuse.
 
 [Dataset and citation](https://psilocybin-research.com/research-dataset.php) ·
-[Interactive R workspace](https://psilocybin-research.com/webr)
+[Interactive R workspace](https://psilocybin-research.com/webR)
 
 MIT licence applies to package code; dataset/source rights are separate.
 

@@ -1,3 +1,7 @@
+# psilocybinresearch 0.1.4
+
+* Use the canonical interactive R workspace URL to avoid a permanent redirect in CRAN incoming URL checks.
+
 # psilocybinresearch 0.1.3
 
 * Use `\donttest{}` for live download examples, as requested by CRAN; the fast annual-count example remains automatically tested.

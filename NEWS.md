@@ -1,3 +1,8 @@
+# psilocybinresearch 0.1.3
+
+* Use `\donttest{}` for live download examples, as requested by CRAN; the fast annual-count example remains automatically tested.
+* Use a temporary snapshot directory and remove it after the download example.
+
 # psilocybinresearch 0.1.2
 
 * Make the catalogue URL clickable in DESCRIPTION.

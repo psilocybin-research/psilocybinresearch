@@ -14,10 +14,13 @@ snapshot_citation(data)
 \details{Artifacts are checked against manifest byte counts and SHA-256 digests before reading. Checksums establish consistency with the selected manifest, not independent authenticity. RDS is downloaded only from the manifest's HTTPS origin and pinned snapshot URL. Save completed directories for reproducibility and offline R use. Existing downloads are never overwritten. Catalogue records can include preprints, registrations and articles describing the same study. Counts are not effect sizes, participants or independent studies. Source rights and limitations remain in the dataset metadata.}
 \examples{
 annual_counts(data.frame(publication_year = c(2025L, 2025L, NA_integer_)))
-\dontrun{
+\donttest{
+# Downloads live public data and requires internet access.
 m <- research_manifest()
-download_snapshot("snapshot-001", m)
-x <- read_snapshot("snapshot-001")
+snapshot_dir <- tempfile("psilocybinresearch-example-")
+download_snapshot(snapshot_dir, m)
+x <- read_snapshot(snapshot_dir)
 annual_counts(x)
 snapshot_citation(x)
+unlink(snapshot_dir, recursive = TRUE)
 }}
